@@ -51,3 +51,30 @@ Hak cipta © 2026 Studio Cyber Development.
 
 Dibuat untuk pengembangan dan pembelajaran aplikasi kasir.
 
+
+## 🚀 My Skills
+
+### 💻 Programming
+- HTML
+- CSS
+- JavaScript
+- Python
+- PHP
+
+### 🛠️ Tools
+- Git & GitHub
+- Visual Studio Code
+- MySQL
+
+### 🎮 Development
+- Unity
+- Web Development
+- App Development
+
+---
+### 👨‍💻 About Me
+Learning to build modern websites,
+applications, and games.
+
+Created by Studio Cyber Development.
+
